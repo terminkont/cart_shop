@@ -1,5 +1,4 @@
 
-/* Общие настройки страницы */
 * {
     box-sizing: border-box;
 }
@@ -14,7 +13,6 @@ body {
     min-height: 100vh;
 }
 
-/* Карточка товара */
 .product-card {
     width: 320px;
     max-width: 95%;
@@ -25,12 +23,9 @@ body {
     transition: 0.3s;
 }
 
-/* Анимация при наведении */
 .product-card:hover {
     transform: translateY(-5px);
 }
-
-/* Изображение товара */
 .product-image {
     position: relative;
     background: #ffffff;
@@ -44,16 +39,12 @@ body {
     object-fit: contain;
     display: block;
 }
-
-/* Категория */
 .category {
     margin-top: 16px;
     color: #000000;
     font-size: 12px;
     text-transform: uppercase;
 }
-
-/* Название товара */
 h2 {
     font-size: 21px;
     margin: 8px 0;
@@ -64,14 +55,11 @@ h2 {
     font-size: 12px;
 }
 
-/* Описание */
 .description {
     font-size: 14px;
     color: #777;
     line-height: 1.5;
 }
-
-/* Стоимость */
 .price {
     display: flex;
     align-items: center;
