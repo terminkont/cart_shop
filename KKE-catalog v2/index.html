@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Каталог промышленного оборудования
+  </title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="catalog-home">
+<header class="header">
+<div class="wrap header-inner">
+<form action="index.html" class="search" id="shop-search" method="get"><button aria-label="Найти" type="submit"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></button>
+<input aria-label="Поиск оборудования" id="search-input" name="q" placeholder="Найти оборудование" type="search"/>
+<kbd class="search-shortcut">Ctrl + K</kbd></form>
+<nav aria-label="Меню" class="header-actions">
+<a class="favorites-nav" href="index.html?favorites=1#products">
+<span aria-hidden="true" class="favorites-nav-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg><b class="favorites-count" data-favorite-count="" hidden="">
+        0
+       </b></span>
+      Закладки
+     </a>
+<span class="header-location"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Алматы, Казахстан</span></nav>
+</div>
+</header>
+<main class="wrap home-main">
+<section aria-labelledby="home-title" class="home-intro"><span aria-hidden="true" class="intro-accent"></span>
+<h1 id="home-title">Каталог промышленного оборудования</h1>
+<p>Регулирование, измерение и контроль технологических параметров</p></section>
+<div class="catalog-layout">
+<aside aria-label="Фильтры оборудования" class="catalog-filters">
+<div class="filters-heading"><h2><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"></path></svg>Каталог</h2><button aria-controls="filter-content" aria-expanded="true" aria-label="Свернуть фильтры" class="filter-toggle" type="button">⌃</button></div>
+
+
+
+<div id="filter-content"><section aria-label="Категории оборудования" class="home-categories">
+<button aria-pressed="true" class="category-tile selected" data-filter="all" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="7" rx="1" width="7" x="3" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="7" x="3" y="14"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect></svg></span>
+<span>
+<strong>
+         Все оборудование
+        </strong>
+<small>
+         30 позиций
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+<button aria-pressed="false" class="category-tile" data-filter="regulator" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M3 9v6m18-6v6M3 12h5m8 0h5M8 8l8 8V8l-8 8zM12 8V4m-4 0h8"></path></svg></span>
+<span>
+<strong>
+         Регуляторы давления
+        </strong>
+<small>
+         4 позиции
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+<button aria-pressed="false" class="category-tile" data-filter="reducer" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M3 12h4l3-4h4l3 4h4M3 15h4l3 4h4l3-4h4M12 8V5m-4 0h8"></path></svg></span>
+<span>
+<strong>
+         Редукторы давления
+        </strong>
+<small>
+         4 позиции
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+<button aria-pressed="false" class="category-tile" data-filter="controller" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="12" rx="2" width="18" x="3" y="6"></rect><path d="M7 9h7v6H7zM17 9v1m0 4v1"></path></svg></span>
+<span>
+<strong>
+         Контроллеры
+        </strong>
+<small>
+         2 позиции
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+<button aria-pressed="false" class="category-tile" data-filter="sensor" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><circle cx="12" cy="10" r="7"></circle><path d="M12 10l3-4m-3 11v4m-3 0h6"></path></svg></span>
+<span>
+<strong>
+         Датчики давления
+        </strong>
+<small>
+         6 позиций
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+<button aria-pressed="false" class="category-tile" data-filter="temperature" type="button">
+<span class="category-symbol"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M9 14V5a3 3 0 0 1 6 0v9a5 5 0 1 1-6 0zM12 8v9"></path><circle cx="12" cy="18" r="1.5"></circle></svg></span>
+<span>
+<strong>
+         Датчики температуры
+        </strong>
+<small>
+         14 позиций
+        </small>
+</span>
+<span aria-hidden="true" class="category-chevron">›</span></button>
+</section><div class="filter-brand">
+<h3>
+       Производитель
+      </h3>
+<div class="filter-brand-name"><label><input checked="" id="manufacturer-filter" type="checkbox"/> Honeywell</label><span>30</span></div>
+</div><button class="filter-clear" type="button">
+      Сбросить фильтры
+     </button></div></aside>
+<section class="home-products" id="products">
+<div class="home-section-heading">
+<div class="result-heading">
+<h2 id="products-heading">Оборудование в каталоге</h2>
+<p aria-live="polite" id="result-count">
+        30 позиций
+       </p>
+</div>
+<div class="home-view-actions"><div aria-label="Вид каталога" class="view-switch"><button aria-label="Сетка" aria-pressed="true" data-view="grid" title="Сетка" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="7" rx="1" width="7" x="3" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="7" x="3" y="14"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect></svg></button><button aria-label="Список" aria-pressed="false" data-view="list" title="Список" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h1M3 12h1M3 19h1"></path></svg></button></div>
+<a class="all-products-link" hidden="" href="index.html#products" id="all-products-link">
+        ← Все оборудование
+       </a>
+<button class="reset-filters" hidden="" id="reset-filters" type="button">
+        Сбросить фильтры
+       </button>
+<label class="sort-control">
+        Сортировка
+        <select id="sort-products">
+<option value="default">
+          По умолчанию
+         </option>
+<option value="asc">
+          По названию А–Я
+         </option>
+<option value="desc">
+          По названию Я–А
+         </option>
+</select>
+</label>
+</div>
+</div>
+<div class="home-product-grid" id="catalog-grid">
+<article class="home-product" data-category="regulator" data-search="Honeywell HON 330 Регулятор давления газа прямого действия До 16 бар Ду 25–100">
+<a aria-label="Открыть HON 330" class="home-product-image" href="hon330.html">
+<img alt="Honeywell HON 330" class="home-slide" src="images/previews/regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon330-catalog.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon330-section.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Регулятор давления газа прямого действия HON 330" aria-pressed="false" class="card-favorite" data-favorite-id="hon330.html" data-favorite-name="Регулятор давления газа прямого действия HON 330" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon330.html">Регулятор давления газа HON 330</a>
+</h3>
+<p class="home-model">Модель: HON 330</p>
+<div class="home-specs">
+<span>
+          До 16 бар
+         </span>
+<span>
+          Ду 25–100
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon330.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon330.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon330.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="regulator" data-search="Honeywell HON 300 / HON 300 t Регулятор давления газа 16 / 4 бар Ду 25">
+<a aria-label="Открыть HON 300 / HON 300 t" class="home-product-image" href="hon300.html">
+<img alt="Honeywell HON 300 / HON 300 t" class="home-slide" src="images/previews/hon300-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon300-catalog.jpg"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon300-section.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Регулятор давления газа HON 300 / HON 300 t" aria-pressed="false" class="card-favorite" data-favorite-id="hon300.html" data-favorite-name="Регулятор давления газа HON 300 / HON 300 t" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon300.html">
+          Регулятор давления газа HON 300 / HON 300 t
+         </a>
+</h3>
+<p class="home-model">Модель: HON 300 / HON 300 t</p>
+<div class="home-specs">
+<span>
+          16 / 4 бар
+         </span>
+<span>
+          Ду 25
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon300.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon300.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon300.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="reducer" data-search="Honeywell Редуктор давления газа HON 219 (D119a) До 50 бар 8 мбар – 8 бар*">
+<a aria-label="Открыть HON 219 (D119a)" class="home-product-image" href="hon219.html">
+<img alt="Honeywell HON 219 (D119a)" class="home-slide" src="images/previews/hon219-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon219-photo2.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon219-photo3.png"/>
+</a>
+<button aria-label="Добавить в закладки: Редуктор давления газа HON 219 (D119a)" aria-pressed="false" class="card-favorite" data-favorite-id="hon219.html" data-favorite-name="Редуктор давления газа HON 219 (D119a)" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon219.html">
+          Редуктор давления газа HON 219 (D119a)
+         </a>
+</h3>
+<p class="home-model">Модель: HON 219 (D119a)</p>
+<div class="home-specs">
+<span>
+          До 50 бар
+         </span>
+<span>
+          8 мбар – 8 бар*
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon219.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon219.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon219.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="regulator" data-search="Honeywell Регулятор давления газа HON 512 До 100 бар 0,3–90 бар*">
+<a aria-label="Открыть HON 512" class="home-product-image" href="hon512.html">
+<img alt="Honeywell HON 512" class="home-slide" src="images/previews/hon512-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon512-photo2.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon512-photo3.png"/>
+</a>
+<button aria-label="Добавить в закладки: Регулятор давления газа HON 512" aria-pressed="false" class="card-favorite" data-favorite-id="hon512.html" data-favorite-name="Регулятор давления газа HON 512" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon512.html">
+          Регулятор давления газа HON 512
+         </a>
+</h3>
+<p class="home-model">Модель: HON 512</p>
+<div class="home-specs">
+<span>
+          До 100 бар
+         </span>
+<span>
+          0,3–90 бар*
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon512.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon512.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon512.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="controller" data-search="Honeywell Контроллер автоматизации технологических процессов ControlEdge HC900 Modbus TCP / RTU 0…+60 °C контроллер">
+<a aria-label="Открыть ControlEdge HC900" class="home-product-image" href="hc900.html">
+<img alt="Контроллер Honeywell ControlEdge HC900 — вид спереди" class="home-slide controller-image" src="images/previews/hc900-photo1.webp"/>
+<img alt="" aria-hidden="true" class="home-slide controller-image" hidden="" src="images/hc900-photo2.webp"/>
+<img alt="" aria-hidden="true" class="home-slide controller-image" hidden="" src="images/hc900-photo3.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Контроллер автоматизации технологических процессов ControlEdge HC900" aria-pressed="false" class="card-favorite" data-favorite-id="hc900.html" data-favorite-name="Контроллер автоматизации технологических процессов ControlEdge HC900" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hc900.html">Контроллер Honeywell ControlEdge HC900</a>
+</h3>
+<p class="home-model">Модель: ControlEdge HC900</p>
+<div class="home-specs">
+<span>
+          Modbus TCP / RTU
+         </span>
+<span>
+          0…+60 °C
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hc900.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hc900.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hc900.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик перепада давления Honeywell SmartLine STD800 STD800 STD810 STD815 STD820 STD830 STD870 дифференциальное давление разность давлений преобразователь давления До ±0,025 % (опция) До 400:1">
+<a aria-label="Открыть STD800" class="home-product-image" href="std800.html">
+<img alt="Honeywell SmartLine STD800" class="home-slide" src="images/previews/std800-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/std800-catalog.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/std800-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик перепада давления Honeywell SmartLine STD800" aria-pressed="false" class="card-favorite" data-favorite-id="std800.html" data-favorite-name="Датчик перепада давления Honeywell SmartLine STD800" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="std800.html">Датчик перепада давления Honeywell STD800</a>
+</h3>
+<p class="home-model">Модель: SmartLine STD800</p>
+<div class="home-specs">
+<span>
+          До ±0,025 % (опция)
+         </span>
+<span>
+          До 400:1
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="std800.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="std800.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="std800.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT650 датчик температуры термометр SmartLine STT температура DIN-рейка HART 7">
+<a aria-label="Открыть STT650" class="home-product-image" href="stt650.html">
+<img alt="Оборудование Honeywell — иллюстрация" class="home-slide" src="images/previews/stt650-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT650" aria-pressed="false" class="card-favorite" data-favorite-id="stt650.html" data-favorite-name="Преобразователь температуры Honeywell STT650" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt650.html">Преобразователь температуры Honeywell STT650</a>
+</h3>
+<p class="home-model">Модель: STT650</p>
+<div class="home-specs">
+<span>
+          DIN-рейка
+         </span>
+<span>
+          HART 7
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt650.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt650.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt650.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="reducer" data-search="Honeywell Редуктор давления газа HON 213 (D 36 Hb) Манометр 0–400 бар Пружины: 0,2–70 бар*">
+<a aria-label="Открыть HON 213 (D 36 Hb)" class="home-product-image" href="hon213.html">
+<img alt="Honeywell HON 213 (D 36 Hb)" class="home-slide" src="images/previews/hon213-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon213-photo2.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon213-photo3.png"/>
+</a>
+<button aria-label="Добавить в закладки: Редуктор давления газа HON 213 (D 36 Hb)" aria-pressed="false" class="card-favorite" data-favorite-id="hon213.html" data-favorite-name="Редуктор давления газа HON 213 (D 36 Hb)" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon213.html">
+          Редуктор давления газа HON 213 (D 36 Hb)
+         </a>
+</h3>
+<p class="home-model">Модель: HON 213 (D 36 Hb)</p>
+<div class="home-specs">
+<span>
+          Манометр 0–400 бар
+         </span>
+<span>
+          Пружины: 0,2–70 бар*
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon213.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon213.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon213.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="reducer" data-search="Honeywell HON 210 Двухступенчатый редуктор давления До 100 бар 0,020–3,5 бар">
+<a aria-label="Открыть HON 210" class="home-product-image" href="hon210.html">
+<img alt="Honeywell HON 210" class="home-slide" src="images/previews/hon210-catalog.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon210-section.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon210-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Двухступенчатый редуктор давления HON 210" aria-pressed="false" class="card-favorite" data-favorite-id="hon210.html" data-favorite-name="Двухступенчатый редуктор давления HON 210" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon210.html">
+          Двухступенчатый редуктор давления HON 210
+         </a>
+</h3>
+<p class="home-model">Модель: HON 210</p>
+<div class="home-specs">
+<span>
+          До 100 бар
+         </span>
+<span>
+          0,020–3,5 бар
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon210.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon210.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon210.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="regulator" data-search="Honeywell HON 201 Двухступенчатый регулятор давления газа До 100 бар 0,02–2,00 бар">
+<a aria-label="Открыть HON 201" class="home-product-image" href="hon201.html">
+<img alt="Honeywell HON 201" class="home-slide" src="images/previews/hon201-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon201-section.jpg"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon201-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Двухступенчатый регулятор давления газа HON 201" aria-pressed="false" class="card-favorite" data-favorite-id="hon201.html" data-favorite-name="Двухступенчатый регулятор давления газа HON 201" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon201.html">
+          Двухступенчатый регулятор давления газа HON 201
+         </a>
+</h3>
+<p class="home-model">Модель: HON 201</p>
+<div class="home-specs">
+<span>
+          До 100 бар
+         </span>
+<span>
+          0,02–2,00 бар
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon201.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon201.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon201.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="reducer" data-search="Honeywell Редуктор давления газа HON 214 (D144a) PS до 350 бар 1–70 бар">
+<a aria-label="Открыть HON 214 (D144a)" class="home-product-image" href="hon214.html">
+<img alt="Honeywell HON 214 (D144a)" class="home-slide" src="images/previews/hon214-regulator.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon214-photo2.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/hon214-photo3.png"/>
+</a>
+<button aria-label="Добавить в закладки: Редуктор давления газа HON 214 (D144a)" aria-pressed="false" class="card-favorite" data-favorite-id="hon214.html" data-favorite-name="Редуктор давления газа HON 214 (D144a)" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="hon214.html">
+          Редуктор давления газа HON 214 (D144a)
+         </a>
+</h3>
+<p class="home-model">Модель: HON 214 (D144a)</p>
+<div class="home-specs">
+<span>
+          PS до 350 бар
+         </span>
+<span>
+          1–70 бар
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="hon214.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="hon214.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="hon214.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="controller" data-search="Honeywell Контроллер дистанционного управления ControlEdge RTU2020 1,8 Вт −40…+75 °C контроллер">
+<a aria-label="Открыть ControlEdge RTU2020" class="home-product-image" href="rtu2020.html">
+<img alt="Модули Honeywell ControlEdge RTU2020" class="home-slide controller-image" src="images/previews/rtu2020-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Контроллер дистанционного управления ControlEdge RTU2020" aria-pressed="false" class="card-favorite" data-favorite-id="rtu2020.html" data-favorite-name="Контроллер дистанционного управления ControlEdge RTU2020" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="rtu2020.html">
+          Контроллер дистанционного управления ControlEdge RTU2020
+         </a>
+</h3>
+<p class="home-model">Модель: ControlEdge RTU2020</p>
+<div class="home-specs">
+<span>
+          1,8 Вт
+         </span>
+<span>
+          −40…+75 °C
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="rtu2020.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="rtu2020.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="rtu2020.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик перепада давления Honeywell SmartLine STD700 STD720 STD730 STD770 дифференциальное давление разность давлений SmartLine преобразователь давления До ±0,05 % HART / DE">
+<a aria-label="Открыть STD700" class="home-product-image" href="std700.html">
+<img alt="Honeywell SmartLine STD700" class="home-slide" src="images/previews/std700-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/std700-catalog.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/std700-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик перепада давления Honeywell SmartLine STD700" aria-pressed="false" class="card-favorite" data-favorite-id="std700.html" data-favorite-name="Датчик перепада давления Honeywell SmartLine STD700" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="std700.html">
+          Датчик перепада давления Honeywell SmartLine STD700
+         </a>
+</h3>
+<p class="home-model">Модель: SmartLine STD700</p>
+<div class="home-specs">
+<span>
+          До ±0,05 %
+         </span>
+<span>
+          HART / DE
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="std700.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="std700.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="std700.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик избыточного давления Honeywell SmartLine STG700 STG740 STG770 STG74L STG77L STG78L STG79L STG70L манометрическое давление SmartLine преобразователь давления До 690 бар* До ±0,065 %">
+<a aria-label="Открыть STG700" class="home-product-image" href="stg700.html">
+<img alt="Honeywell SmartLine STG700" class="home-slide" src="images/previews/stg700-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg700-catalog.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg700-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик избыточного давления Honeywell SmartLine STG700" aria-pressed="false" class="card-favorite" data-favorite-id="stg700.html" data-favorite-name="Датчик избыточного давления Honeywell SmartLine STG700" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stg700.html">
+          Датчик избыточного давления Honeywell SmartLine STG700
+         </a>
+</h3>
+<p class="home-model">Модель: SmartLine STG700</p>
+<div class="home-specs">
+<span>
+          До 690 бар*
+         </span>
+<span>
+          До ±0,065 %
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stg700.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stg700.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stg700.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик давления с выносными мембранными разделителями Honeywell SmartLine STR800 STR82D STR83D STR84G STR87G STR84A выносные мембраны мембранные разделители капилляры датчик уровня абсолютного давления SmartLine преобразователь давления До ±0,065 % Выносные разделители">
+<a aria-label="Открыть STR800" class="home-product-image" href="str800.html">
+<img alt="Honeywell SmartLine STR800" class="home-slide" src="images/previews/str800-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/str800-catalog.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/str800-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик давления с выносными мембранными разделителями Honeywell SmartLine STR800" aria-pressed="false" class="card-favorite" data-favorite-id="str800.html" data-favorite-name="Датчик давления с выносными мембранными разделителями Honeywell SmartLine STR800" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="str800.html">
+          Датчик давления с выносными мембранными разделителями Honeywell SmartLine STR800
+         </a>
+</h3>
+<p class="home-model">Модель: SmartLine STR800</p>
+<div class="home-specs">
+<span>
+          До ±0,065 %
+         </span>
+<span>
+          Выносные разделители
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="str800.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="str800.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="str800.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик избыточного давления Honeywell SmartLine STG800 STG800 STG830 STG83L STG840 STG84L STG870 STG87L STG88L STG89L манометрическое давление преобразователь давления До 690 бар* До ±0,025 % (опция)">
+<a aria-label="Открыть STG800" class="home-product-image" href="stg800.html">
+<img alt="Honeywell SmartLine STG800" class="home-slide" src="images/previews/stg800-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg800-photo2.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg800-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик избыточного давления Honeywell SmartLine STG800" aria-pressed="false" class="card-favorite" data-favorite-id="stg800.html" data-favorite-name="Датчик избыточного давления Honeywell SmartLine STG800" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stg800.html">
+          Датчик избыточного давления Honeywell SmartLine STG800
+         </a>
+</h3>
+<p class="home-model">Модель: SmartLine STG800</p>
+<div class="home-specs">
+<span>
+          До 690 бар*
+         </span>
+<span>
+          До ±0,025 % (опция)
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stg800.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stg800.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stg800.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="sensor" data-search="Датчик избыточного давления Honeywell ST 3000 Series 900 STG900 STG944 STG94L STG974 STG97L STG98L STG99L ST3000 ST 3000 Series 900 серия 900 манометрическое давление преобразователь давления До 690 бар* 4–20 мА / DE">
+<a aria-label="Открыть STG900" class="home-product-image" href="stg900.html">
+<img alt="Honeywell ST 3000 Series 900" class="home-slide" src="images/previews/stg900-photo.webp"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg900-catalog.png"/>
+<img alt="" aria-hidden="true" class="home-slide" hidden="" src="images/stg900-drawing.png"/>
+</a>
+<button aria-label="Добавить в закладки: Датчик избыточного давления Honeywell ST 3000 Series 900" aria-pressed="false" class="card-favorite" data-favorite-id="stg900.html" data-favorite-name="Датчик избыточного давления Honeywell ST 3000 Series 900" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stg900.html">
+          Датчик избыточного давления Honeywell ST 3000 Series 900
+         </a>
+</h3>
+<p class="home-model">Модель: ST 3000 Series 900</p>
+<div class="home-specs">
+<span>
+          До 690 бар*
+         </span>
+<span>
+          4–20 мА / DE
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stg900.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stg900.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stg900.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT25T датчик температуры термометр SmartLine STT температура RTD термопара RTD / термопары HART">
+<a aria-label="Открыть STT25T" class="home-product-image" href="stt25t.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt25t-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT25T" aria-pressed="false" class="card-favorite" data-favorite-id="stt25t.html" data-favorite-name="Преобразователь температуры Honeywell STT25T" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt25t.html">
+          Преобразователь температуры Honeywell STT25T
+         </a>
+</h3>
+<p class="home-model">Модель: STT25T</p>
+<div class="home-specs">
+<span>
+          RTD / термопары
+         </span>
+<span>
+          HART
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt25t.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt25t.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt25t.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT35F датчик температуры термометр SmartLine STT температура RTD термопара RTD / термопары Промышленный КИП">
+<a aria-label="Открыть STT35F" class="home-product-image" href="stt35f.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt35f-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT35F" aria-pressed="false" class="card-favorite" data-favorite-id="stt35f.html" data-favorite-name="Преобразователь температуры Honeywell STT35F" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt35f.html">
+          Преобразователь температуры Honeywell STT35F
+         </a>
+</h3>
+<p class="home-model">Модель: STT35F</p>
+<div class="home-specs">
+<span>
+          RTD / термопары
+         </span>
+<span>
+          Промышленный КИП
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt35f.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt35f.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt35f.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT17A датчик температуры термометр SmartLine STT температура RTD термопара RTD / термопары Преобразователь">
+<a aria-label="Открыть STT17A" class="home-product-image" href="stt17a.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt17a-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT17A" aria-pressed="false" class="card-favorite" data-favorite-id="stt17a.html" data-favorite-name="Преобразователь температуры Honeywell STT17A" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt17a.html">
+          Преобразователь температуры Honeywell STT17A
+         </a>
+</h3>
+<p class="home-model">Модель: STT17A</p>
+<div class="home-specs">
+<span>
+          RTD / термопары
+         </span>
+<span>
+          Преобразователь
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt17a.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt17a.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt17a.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT70A датчик температуры термометр SmartLine STT температура RTD термопара  RTD / термопары Промышленный КИП">
+<a aria-label="Открыть STT70A" class="home-product-image" href="stt70a.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt70a-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT70A" aria-pressed="false" class="card-favorite" data-favorite-id="stt70a.html" data-favorite-name="Преобразователь температуры Honeywell STT70A" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt70a.html">
+          Преобразователь температуры Honeywell STT70A
+         </a>
+</h3>
+<p class="home-model">Модель: STT70A</p>
+<div class="home-specs">
+<span>
+          RTD / термопары
+         </span>
+<span>
+          Промышленный КИП
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt70a.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt70a.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt70a.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell SmartLine STT85A датчик температуры термометр SmartLine STT температура RTD термопара STT850 температурный зонд термозонд STT850 в сборе Pt100 / термопары">
+<a aria-label="Открыть STT85A" class="home-product-image" href="stt85a.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt85a-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell SmartLine STT85A" aria-pressed="false" class="card-favorite" data-favorite-id="stt85a.html" data-favorite-name="Преобразователь температуры Honeywell SmartLine STT85A" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt85a.html">
+          Преобразователь температуры Honeywell SmartLine STT85A
+         </a>
+</h3>
+<p class="home-model">Модель: STT85A</p>
+<div class="home-specs">
+<span>
+          STT850 в сборе
+         </span>
+<span>
+          Pt100 / термопары
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt85a.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt85a.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt85a.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT170 датчик температуры термометр SmartLine STT температура RTD термопара STT173 STT17H 4–20 мА RTD / термопары">
+<a aria-label="Открыть STT170" class="home-product-image" href="stt170.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt170-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT170" aria-pressed="false" class="card-favorite" data-favorite-id="stt170.html" data-favorite-name="Преобразователь температуры Honeywell STT170" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt170.html">
+          Преобразователь температуры Honeywell STT170
+         </a>
+</h3>
+<p class="home-model">Модель: STT170</p>
+<div class="home-specs">
+<span>
+          4–20 мА
+         </span>
+<span>
+          RTD / термопары
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt170.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt170.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt170.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT171 датчик температуры термометр SmartLine STT температура RTD 4–20 мА">
+<a aria-label="Открыть STT171" class="home-product-image" href="stt171.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt171-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT171" aria-pressed="false" class="card-favorite" data-favorite-id="stt171.html" data-favorite-name="Преобразователь температуры Honeywell STT171" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt171.html">
+          Преобразователь температуры Honeywell STT171
+         </a>
+</h3>
+<p class="home-model">Модель: STT171</p>
+<div class="home-specs">
+<span>
+          RTD
+         </span>
+<span>
+          4–20 мА
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt171.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt171.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt171.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT250 датчик температуры термометр SmartLine STT температура Универсальный вход Компактный модуль">
+<a aria-label="Открыть STT250" class="home-product-image" href="stt250.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt250-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT250" aria-pressed="false" class="card-favorite" data-favorite-id="stt250.html" data-favorite-name="Преобразователь температуры Honeywell STT250" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt250.html">
+          Преобразователь температуры Honeywell STT250
+         </a>
+</h3>
+<p class="home-model">Модель: STT250</p>
+<div class="home-specs">
+<span>
+          Универсальный вход
+         </span>
+<span>
+          Компактный модуль
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt250.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt250.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt250.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT350 датчик температуры термометр SmartLine STT температура RTD / термопары Дистанционная настройка">
+<a aria-label="Открыть STT350" class="home-product-image" href="stt350.html">
+<img alt="Преобразователь температуры Honeywell — иллюстрация" class="home-slide" src="images/previews/stt350-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT350" aria-pressed="false" class="card-favorite" data-favorite-id="stt350.html" data-favorite-name="Преобразователь температуры Honeywell STT350" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt350.html">
+          Преобразователь температуры Honeywell STT350
+         </a>
+</h3>
+<p class="home-model">Модель: STT350</p>
+<div class="home-specs">
+<span>
+          RTD / термопары
+         </span>
+<span>
+          Дистанционная настройка
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt350.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt350.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt350.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT700 датчик температуры термометр SmartLine STT температура HART 7 / DE RTD / термопары">
+<a aria-label="Открыть STT700" class="home-product-image" href="stt700.html">
+<img alt="Оборудование Honeywell — иллюстрация" class="home-slide" src="images/previews/stt700-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT700" aria-pressed="false" class="card-favorite" data-favorite-id="stt700.html" data-favorite-name="Преобразователь температуры Honeywell STT700" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt700.html">
+          Преобразователь температуры Honeywell STT700
+         </a>
+</h3>
+<p class="home-model">Модель: STT700</p>
+<div class="home-specs">
+<span>
+          HART 7 / DE
+         </span>
+<span>
+          RTD / термопары
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt700.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt700.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt700.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Температурная измерительная сборка Honeywell STT800 датчик температуры термометр SmartLine STT температура STT820 / 830 / 840 RTD / термопары">
+<a aria-label="Открыть STT800" class="home-product-image" href="stt800.html">
+<img alt="Оборудование Honeywell — иллюстрация" class="home-slide" src="images/previews/stt800-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Температурная измерительная сборка Honeywell STT800" aria-pressed="false" class="card-favorite" data-favorite-id="stt800.html" data-favorite-name="Температурная измерительная сборка Honeywell STT800" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt800.html">
+          Температурная измерительная сборка Honeywell STT800
+         </a>
+</h3>
+<p class="home-model">Модель: STT800</p>
+<div class="home-specs">
+<span>
+          STT820 / 830 / 840
+         </span>
+<span>
+          RTD / термопары
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt800.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt800.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt800.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Преобразователь температуры Honeywell STT850 датчик температуры термометр SmartLine STT температура HART / Fieldbus IP66 / IP67">
+<a aria-label="Открыть STT850" class="home-product-image" href="stt850.html">
+<img alt="Оборудование Honeywell — иллюстрация" class="home-slide" src="images/previews/stt850-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Преобразователь температуры Honeywell STT850" aria-pressed="false" class="card-favorite" data-favorite-id="stt850.html" data-favorite-name="Преобразователь температуры Honeywell STT850" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt850.html">
+          Преобразователь температуры Honeywell STT850
+         </a>
+</h3>
+<p class="home-model">Модель: STT850</p>
+<div class="home-specs">
+<span>
+          HART / Fieldbus
+         </span>
+<span>
+          IP66 / IP67
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt850.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt850.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt850.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article><article class="home-product" data-category="temperature" data-search="Температурная измерительная сборка Honeywell STT840 датчик температуры термометр SmartLine STT температура Фланцевая гильза RTD / термопары">
+<a aria-label="Открыть STT840" class="home-product-image" href="stt840.html">
+<img alt="Оборудование Honeywell — иллюстрация" class="home-slide" src="images/previews/stt840-photo.webp"/>
+</a>
+<button aria-label="Добавить в закладки: Температурная измерительная сборка Honeywell STT840" aria-pressed="false" class="card-favorite" data-favorite-id="stt840.html" data-favorite-name="Температурная измерительная сборка Honeywell STT840" title="Добавить в закладки" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"></path></svg></button>
+<div class="home-product-body"><h3>
+<a href="stt840.html">
+          Температурная измерительная сборка Honeywell STT840
+         </a>
+</h3>
+<p class="home-model">Модель: STT840</p>
+<div class="home-specs">
+<span>
+          Фланцевая гильза
+         </span>
+<span>
+          RTD / термопары
+         </span>
+</div>
+</div>
+<div class="card-actions"><a class="home-product-link" href="stt840.html">Подробнее <span aria-hidden="true">→</span></a><a class="card-secondary" href="stt840.html#characteristics">Характеристики</a><a class="card-secondary card-pdf" href="stt840.html#documentation" title="Техническая документация"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4"></path></svg> PDF</a></div></article></div><nav aria-label="Страницы каталога" class="pagination" id="catalog-pages"></nav>
+<p class="empty-products" hidden="" id="empty-products">По вашему запросу ничего не найдено. Попробуйте изменить название модели или фильтр.</p>
+</section>
+</div><section aria-labelledby="sections-title" class="category-section"><h2 id="sections-title">Разделы каталога</h2><div class="section-grid"><a class="section-tile" data-section="regulator" href="index.html?category=regulator#products"><strong>Регуляторы давления</strong><span aria-hidden="true" class="section-arrow">→</span><img alt="" loading="lazy" src="images/previews/regulator.webp"/></a><a class="section-tile" data-section="reducer" href="index.html?category=reducer#products"><strong>Редукторы давления</strong><span aria-hidden="true" class="section-arrow">→</span><img alt="" loading="lazy" src="images/previews/hon213-regulator.webp"/></a><a class="section-tile" data-section="controller" href="index.html?category=controller#products"><strong>Контроллеры</strong><span aria-hidden="true" class="section-arrow">→</span><img alt="" loading="lazy" src="images/previews/hc900-photo1.webp"/></a><a class="section-tile" data-section="sensor" href="index.html?category=sensor#products"><strong>Датчики давления</strong><span aria-hidden="true" class="section-arrow">→</span><img alt="" loading="lazy" src="images/previews/std800-photo.webp"/></a><a class="section-tile" data-section="temperature" href="index.html?category=temperature#products"><strong>Датчики температуры</strong><span aria-hidden="true" class="section-arrow">→</span><img alt="" loading="lazy" src="images/previews/stt650-photo.webp"/></a></div></section>
+<section aria-labelledby="brand-title" class="home-brand">
+<div>
+<h2 id="brand-title">
+      Производители оборудования
+     </h2>
+</div>
+<a aria-label="Оборудование Honeywell" class="brand-link" href="index.html#products">
+<img alt="Honeywell" class="brand-logo" src="images/honeywell-logo.svg"/>
+</a>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footer-inner">
+<strong>Каталог промышленного оборудования</strong>
+<span>Алматы, Казахстан</span>
+</div>
+</footer>
+<script src="favorites.js">
+</script>
+<script src="home.js">
+</script>
+<script src="home-gallery.js">
+</script>
+<script defer="" src="header.js"></script></body>
+</html>
